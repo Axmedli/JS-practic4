@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>JS</title>
+</head>
+
+<body id="body" class="w-full h-screen flex flex-col justify-center items-center relative">
+    <h1 id="h1" class="hello text-3xl mb-5">Register form</h1>
+
+    <form class="flex flex-col gap-3" action="">
+        <input class="border border-zinc-300 p-3" placeholder="Enter your first name" id="firstnameInput" type="text">
+        <input class="border border-zinc-300 p-3" placeholder="Enter your last name" id="lastnameInput" type="text">
+        <input class="border border-zinc-300 p-3" placeholder="Enter your email" id="emailInput" type="email">
+<!-- ---------------------------------------------------- -->
+        <div class="relative">
+            <input class="border border-zinc-300 p-3" placeholder="Enter your password" id="passwordInput"
+                type="password">
+            <button class="z-100 absolute right-1 top-3">
+
+                <img id="hideBtn" class="cursor-pointer hidden transition duration-200"
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjEuNSI+PHBhdGggZD0iTTMgMTNjMy42LTggMTQuNC04IDE4IDAiLz48cGF0aCBkPSJNMTIgMTdhMyAzIDAgMSAxIDAtNmEzIDMgMCAwIDEgMCA2Ii8+PC9nPjwvc3ZnPg=="
+                    alt="">
+
+                <img id="showBtn" class="cursor-pointer transition duration-200" 
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiIGQ9Ik0zIDEwYTEzLjQgMTMuNCAwIDAgMCAzIDIuNjg1TTIxIDEwYTEzLjQgMTMuNCAwIDAgMS0zIDIuNjg1bS04IDEuNjI0TDkuNSAxNi41bS41LTIuMTlhMTAuNiAxMC42IDAgMCAwIDQgMG0tNCAwYTExLjMgMTEuMyAwIDAgMS00LTEuNjI1bTggMS42MjRsLjUgMi4xOTFtLS41LTIuMTlhMTEuMyAxMS4zIDAgMCAwIDQtMS42MjVtMCAwbDEuNSAxLjgxNU02IDEyLjY4NUw0LjUgMTQuNSIvPjwvc3ZnPg=="
+                    alt="">
+
+            </button>
+        </div>
+<!-- -------------------------------------------------- -->
+
+        <button id="registerBtn"
+            class="hover:bg-red-400 border-1 cursor-pointer active:scale-95 transition duration-200 p-3">Register</button>
+    </form>
+
+    <button id="darkmode"
+        class="absolute top-4 right-6 p-2 hover:bg-red-400 border-1 cursor-pointer active:scale-95 transition duration-200">Enable
+        DarkMode</button>
+</body>
+
+</html>
